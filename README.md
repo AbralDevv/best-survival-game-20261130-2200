@@ -1,5 +1,10 @@
 # Emberwatch: Survive the Long Night
 
+[![Competition](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Rank](https://make.fun/badge/best-survival-game-20261130-2200/AbralDevv/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Reward](https://make.fun/badge/best-survival-game-20261130-2200/AbralDevv/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+
+
 Slug: `best-survival-game-20261130-2200` — make.fun "Make the best survival game".
 
 A top-down survival game in vanilla JS + Canvas (no dependencies, no network). Gather wood, stone and berries,
